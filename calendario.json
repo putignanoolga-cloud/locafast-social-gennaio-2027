@@ -1,0 +1,790 @@
+[
+ {
+  "cartella": "00-gio-31-dic-pranzo-reel-auguri",
+  "quando": "2026-12-31T12:30:00+01:00",
+  "utc": 1798716600,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "01-ven-1-gen-sera-reel-cedolare-2027",
+  "quando": "2027-01-01T19:30:00+01:00",
+  "utc": 1798828200,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "02-sab-2-gen-pranzo-post-1990-hai-tutto",
+  "quando": "2027-01-02T12:30:00+01:00",
+  "utc": 1798889400,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "02-sab-2-gen-sera-reel-ep1-scegli-contratto",
+  "quando": "2027-01-02T19:30:00+01:00",
+  "utc": 1798914600,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "03-dom-3-gen-mattina-storie-quiz-cedolare",
+  "quando": "2027-01-03T11:00:00+01:00",
+  "utc": 1798970400,
+  "tipo": "storie",
+  "file": {
+   "immagini": [
+    "1.jpg",
+    "2.jpg"
+   ]
+  },
+  "chi_pubblica": "Olga, dall'app Instagram (sticker)",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "03-dom-3-gen-sera-carosello-cedolare-5-domande",
+  "quando": "2027-01-03T19:30:00+01:00",
+  "utc": 1799001000,
+  "tipo": "carosello",
+  "file": {
+   "slide": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+   ]
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "04-lun-4-gen-pranzo-post-deposito-3-mensilita",
+  "quando": "2027-01-04T12:30:00+01:00",
+  "utc": 1799062200,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "04-lun-4-gen-sera-reel-concordato-basso-facciamo-i-conti",
+  "quando": "2027-01-04T19:30:00+01:00",
+  "utc": 1799087400,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "05-mar-5-gen-pranzo-post-calcolo-bilocale-borgo-trento",
+  "quando": "2027-01-05T12:30:00+01:00",
+  "utc": 1799148600,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "05-mar-5-gen-sera-reel-ep2-calcolo-canone",
+  "quando": "2027-01-05T19:30:00+01:00",
+  "utc": 1799173800,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "06-mer-6-gen-pranzo-post-befana-registrazione",
+  "quando": "2027-01-06T12:30:00+01:00",
+  "utc": 1799235000,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "06-mer-6-gen-sera-reel-pro-contratto-pronto",
+  "quando": "2027-01-06T19:30:00+01:00",
+  "utc": 1799260200,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "07-gio-7-gen-pranzo-reel-breve-cosa-ti-serve",
+  "quando": "2027-01-07T12:30:00+01:00",
+  "utc": 1799321400,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "07-gio-7-gen-sera-reel-ep3-dati-parti",
+  "quando": "2027-01-07T19:30:00+01:00",
+  "utc": 1799346600,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "08-ven-8-gen-pranzo-storia-novita-pacchetti",
+  "quando": "2027-01-08T12:30:00+01:00",
+  "utc": 1799407800,
+  "tipo": "storie",
+  "file": {
+   "immagini": [
+    "storia.jpg"
+   ]
+  },
+  "chi_pubblica": "Olga, dall'app Instagram (sticker)",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "08-ven-8-gen-sera-reel-pacchetti-1-quanti-contratti",
+  "quando": "2027-01-08T19:30:00+01:00",
+  "utc": 1799433000,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "09-sab-9-gen-pranzo-post-calcolo-trilocale-citta-antica",
+  "quando": "2027-01-09T12:30:00+01:00",
+  "utc": 1799494200,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "09-sab-9-gen-sera-carosello-concordato-o-4piu4",
+  "quando": "2027-01-09T19:30:00+01:00",
+  "utc": 1799519400,
+  "tipo": "carosello",
+  "file": {
+   "slide": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg"
+   ]
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "10-dom-10-gen-mattina-storie-sondaggio-pacchetti",
+  "quando": "2027-01-10T11:00:00+01:00",
+  "utc": 1799575200,
+  "tipo": "storie",
+  "file": {
+   "immagini": [
+    "1.jpg",
+    "2.jpg"
+   ]
+  },
+  "chi_pubblica": "Olga, dall'app Instagram (sticker)",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "10-dom-10-gen-sera-post-cosa-ce-nel-pdf",
+  "quando": "2027-01-10T19:30:00+01:00",
+  "utc": 1799605800,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "11-lun-11-gen-pranzo-post-registrazione-30-giorni",
+  "quando": "2027-01-11T12:30:00+01:00",
+  "utc": 1799667000,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "11-lun-11-gen-sera-reel-5-quartieri",
+  "quando": "2027-01-11T19:30:00+01:00",
+  "utc": 1799692200,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "12-mar-12-gen-pranzo-post-calcolo-monolocale-borgo-roma",
+  "quando": "2027-01-12T12:30:00+01:00",
+  "utc": 1799753400,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "12-mar-12-gen-sera-reel-ep4-canone-e-tasse",
+  "quando": "2027-01-12T19:30:00+01:00",
+  "utc": 1799778600,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "13-mer-13-gen-pranzo-reel-breve-stesso-modello",
+  "quando": "2027-01-13T12:30:00+01:00",
+  "utc": 1799839800,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "13-mer-13-gen-sera-carosello-4piu4-o-3piu2",
+  "quando": "2027-01-13T19:30:00+01:00",
+  "utc": 1799865000,
+  "tipo": "carosello",
+  "file": {
+   "slide": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg"
+   ]
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "14-gio-14-gen-pranzo-post-under-36-cedolare-1",
+  "quando": "2027-01-14T12:30:00+01:00",
+  "utc": 1799926200,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "14-gio-14-gen-sera-reel-proprietario-quanto-posso-chiedere",
+  "quando": "2027-01-14T19:30:00+01:00",
+  "utc": 1799951400,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "15-ven-15-gen-pranzo-storia-pacchetti-non-scadono",
+  "quando": "2027-01-15T12:30:00+01:00",
+  "utc": 1800012600,
+  "tipo": "storie",
+  "file": {
+   "immagini": [
+    "storia.jpg"
+   ]
+  },
+  "chi_pubblica": "Olga, dall'app Instagram (sticker)",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "15-ven-15-gen-sera-carosello-pacchetti-quale-ti-serve",
+  "quando": "2027-01-15T19:30:00+01:00",
+  "utc": 1800037800,
+  "tipo": "carosello",
+  "file": {
+   "slide": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg"
+   ]
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "16-sab-16-gen-pranzo-post-come-si-contano-i-metri",
+  "quando": "2027-01-16T12:30:00+01:00",
+  "utc": 1800099000,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "16-sab-16-gen-sera-reel-ep5-pdf-pronto",
+  "quando": "2027-01-16T19:30:00+01:00",
+  "utc": 1800124200,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "17-dom-17-gen-mattina-storie-quiz-deposito",
+  "quando": "2027-01-17T11:00:00+01:00",
+  "utc": 1800180000,
+  "tipo": "storie",
+  "file": {
+   "immagini": [
+    "1.jpg",
+    "2.jpg"
+   ]
+  },
+  "chi_pubblica": "Olga, dall'app Instagram (sticker)",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "17-dom-17-gen-sera-post-transitorio-senza-motivazione",
+  "quando": "2027-01-17T19:30:00+01:00",
+  "utc": 1800210600,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "18-lun-18-gen-pranzo-post-imu-ridotta-25",
+  "quando": "2027-01-18T12:30:00+01:00",
+  "utc": 1800271800,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "18-lun-18-gen-sera-reel-blue-monday-pregi-e-arredo",
+  "quando": "2027-01-18T19:30:00+01:00",
+  "utc": 1800297000,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "19-mar-19-gen-pranzo-post-calcolo-borgo-venezia-65-mq",
+  "quando": "2027-01-19T12:30:00+01:00",
+  "utc": 1800358200,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "19-mar-19-gen-sera-carosello-disdetta-i-tempi",
+  "quando": "2027-01-19T19:30:00+01:00",
+  "utc": 1800383400,
+  "tipo": "carosello",
+  "file": {
+   "slide": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg"
+   ]
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "20-mer-20-gen-pranzo-reel-breve-scadenze-calendario",
+  "quando": "2027-01-20T12:30:00+01:00",
+  "utc": 1800444600,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "20-mer-20-gen-sera-carosello-transitorio-da-1-a-18-mesi",
+  "quando": "2027-01-20T19:30:00+01:00",
+  "utc": 1800469800,
+  "tipo": "carosello",
+  "file": {
+   "slide": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg"
+   ]
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "21-gio-21-gen-pranzo-post-hai-contato-tutto",
+  "quando": "2027-01-21T12:30:00+01:00",
+  "utc": 1800531000,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "21-gio-21-gen-sera-reel-un-codice-per-ufficio",
+  "quando": "2027-01-21T19:30:00+01:00",
+  "utc": 1800556200,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "22-ven-22-gen-pranzo-storia-pacchetto-25-11-96",
+  "quando": "2027-01-22T12:30:00+01:00",
+  "utc": 1800617400,
+  "tipo": "storie",
+  "file": {
+   "immagini": [
+    "storia.jpg"
+   ]
+  },
+  "chi_pubblica": "Olga, dall'app Instagram (sticker)",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "22-ven-22-gen-sera-reel-pacchetti-3-definitivo-vero3",
+  "quando": "2027-01-22T19:30:00+01:00",
+  "utc": 1800642600,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "23-sab-23-gen-pranzo-post-attestazione-di-rispondenza",
+  "quando": "2027-01-23T12:30:00+01:00",
+  "utc": 1800703800,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "23-sab-23-gen-sera-reel-ep6-transitorio-e-studenti",
+  "quando": "2027-01-23T19:30:00+01:00",
+  "utc": 1800729000,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "24-dom-24-gen-mattina-storie-quiz-balcone",
+  "quando": "2027-01-24T11:00:00+01:00",
+  "utc": 1800784800,
+  "tipo": "storie",
+  "file": {
+   "immagini": [
+    "1.jpg",
+    "2.jpg"
+   ]
+  },
+  "chi_pubblica": "Olga, dall'app Instagram (sticker)",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "24-dom-24-gen-sera-post-checklist-prima-della-firma",
+  "quando": "2027-01-24T19:30:00+01:00",
+  "utc": 1800815400,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "25-lun-25-gen-pranzo-post-i-dati-restano-sul-tuo-dispositivo",
+  "quando": "2027-01-25T12:30:00+01:00",
+  "utc": 1800876600,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "25-lun-25-gen-sera-reel-under-36-cedolare-1",
+  "quando": "2027-01-25T19:30:00+01:00",
+  "utc": 1800901800,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "26-mar-26-gen-pranzo-post-calcolo-studenti-veronetta",
+  "quando": "2027-01-26T12:30:00+01:00",
+  "utc": 1800963000,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "26-mar-26-gen-sera-carosello-contratto-per-studenti",
+  "quando": "2027-01-26T19:30:00+01:00",
+  "utc": 1800988200,
+  "tipo": "carosello",
+  "file": {
+   "slide": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg"
+   ]
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "27-mer-27-gen-pranzo-reel-breve-salva-e-riprendi",
+  "quando": "2027-01-27T12:30:00+01:00",
+  "utc": 1801049400,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "27-mer-27-gen-sera-carosello-posto-auto-e-garage",
+  "quando": "2027-01-27T19:30:00+01:00",
+  "utc": 1801074600,
+  "tipo": "carosello",
+  "file": {
+   "slide": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg"
+   ]
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "28-gio-28-gen-pranzo-post-mancano-11-mesi-cedolare-5",
+  "quando": "2027-01-28T12:30:00+01:00",
+  "utc": 1801135800,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "28-gio-28-gen-sera-reel-3-errori-da-non-fare",
+  "quando": "2027-01-28T19:30:00+01:00",
+  "utc": 1801161000,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "29-ven-29-gen-pranzo-storia-un-codice-per-ufficio",
+  "quando": "2027-01-29T12:30:00+01:00",
+  "utc": 1801222200,
+  "tipo": "storie",
+  "file": {
+   "immagini": [
+    "storia.jpg"
+   ]
+  },
+  "chi_pubblica": "Olga, dall'app Instagram (sticker)",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "29-ven-29-gen-sera-carosello-pacchetti-4-un-codice-tutta-agenzia",
+  "quando": "2027-01-29T19:30:00+01:00",
+  "utc": 1801247400,
+  "tipo": "carosello",
+  "file": {
+   "slide": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg"
+   ]
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "30-sab-30-gen-pranzo-post-calcolo-trilocale-borgo-milano",
+  "quando": "2027-01-30T12:30:00+01:00",
+  "utc": 1801308600,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "30-sab-30-gen-sera-reel-dal-cap-al-pdf-in-60-secondi",
+  "quando": "2027-01-30T19:30:00+01:00",
+  "utc": 1801333800,
+  "tipo": "reel",
+  "file": {
+   "reel": "reel.mp4",
+   "copertina": "copertina.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "31-dom-31-gen-mattina-storie-ripasso-4-contratti",
+  "quando": "2027-01-31T11:00:00+01:00",
+  "utc": 1801389600,
+  "tipo": "storie",
+  "file": {
+   "immagini": [
+    "1.jpg",
+    "2.jpg"
+   ]
+  },
+  "chi_pubblica": "Olga, dall'app Instagram (sticker)",
+  "stato": "da pubblicare"
+ },
+ {
+  "cartella": "31-dom-31-gen-sera-post-gennaio-in-4-numeri",
+  "quando": "2027-01-31T19:30:00+01:00",
+  "utc": 1801420200,
+  "tipo": "post",
+  "file": {
+   "immagine": "immagine.jpg"
+  },
+  "chi_pubblica": "automatico",
+  "stato": "da pubblicare"
+ }
+]

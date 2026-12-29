@@ -1,0 +1,16 @@
+Dal CAP al PDF · Episodio 3: i dati di proprietario e inquilino ✍️
+
+Sul sito vero, con dati inventati:
+1️⃣ Scrivi nome, cognome e codice fiscale del proprietario
+2️⃣ La data di nascita la ricava da sola dal codice fiscale ✨
+3️⃣ Aggiungi la residenza
+4️⃣ Stesso modulo per l'inquilino (e se sono in due, aggiungi il secondo)
+5️⃣ Intanto, nell'anteprima, il contratto si scrive da solo, dal vivo
+
+Niente fogli da ricopiare, niente file da sistemare. E i dati restano sul tuo dispositivo: a noi non arriva nulla.
+
+Nel prossimo episodio: canone e tasse, con la cedolare al 5%.
+
+👉 Prova tu: locafast.it (link in bio)
+
+#Verona #AffittoVerona #ContrattoAffitto #CanoneConcordato #Proprietari #LocaFast
