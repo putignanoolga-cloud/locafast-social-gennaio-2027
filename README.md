@@ -1,0 +1,1 @@
+# locafast-social-gennaio-2027
